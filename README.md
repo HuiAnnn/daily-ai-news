@@ -5,7 +5,7 @@ This repo is a **daily AI news digest**, updated automatically once per day (tim
 
 ## Latest / 最新
 
-- [2026-12-02](news/2026-12-02.md)
+- [2026-12-03](news/2026-12-03.md)
 
 ## Structure / 目录结构
 
